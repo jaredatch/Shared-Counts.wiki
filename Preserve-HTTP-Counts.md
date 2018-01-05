@@ -18,7 +18,7 @@ Lastly, we provide filter that can be used to only check/preserve HTTP counts fo
  *
  * @return bool
  */
-function shared_count_maybe_preserve_http( $preserve, $id ) {
+function shared_counts_maybe_preserve_http( $preserve, $id ) {
 	
 	// Published date.
 	$post_date = get_the_date( 'U', $id );
@@ -35,5 +35,5 @@ function shared_count_maybe_preserve_http( $preserve, $id ) {
 	// This will return true by default.
 	return $preserve;
 }
-add_filter( 'shared_counts_preserve_http, 'shared_count_maybe_preserve_http', 10, 2 );
+add_filter( 'shared_counts_preserve_http, 'shareds_count_maybe_preserve_http', 10, 2 );
 ```
