@@ -1,5 +1,3 @@
-# Shared Counts Customizations
-
 Shared Counts is built for performance and customization. It's the perfect tool for implementing social sharing links on your WordPress website.
 
 ## Filters
