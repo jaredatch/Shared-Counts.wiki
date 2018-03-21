@@ -10,13 +10,13 @@ There are 3 available options for the Count Sources plugin setting.
 
 This is our recommendation. Unless a special use case is at play, you should use this. SharedCount.com is a service that collects and returns all the share counts.
 
-With this setting, all (non Twitter) share counts are pulled from the SharedCount.com API. We prefer this because using a single API is more reliable and performant.
+With this setting, all (non Twitter/Yummly) share counts are pulled from the SharedCount.com API. We prefer this because using a single API is more reliable and performant.
 
 Signing up for an account on [https://sharedcount.com](SharedCount.com) is free and takes 2 minutes. Afterwards you will copy the API key from the account area and paste it in the Shared Counts plugin setting. After that, we do the rest!
 
-Free accounts receive 1,000 API calls per day. This limit will accommodate small to medium sites.
+Free accounts receive 1,000 API calls per day. This limit will accommodate small sites.
 
-If you connect your SharedCount.com account to your Facebook account (look in your SharedCount.com account area), you receive 10,000 API calls per day. With the caching methods in Shared Counts, this limit should large sites. For reference, a site with ~3,000 posts uses between 500-1500 API calls per day. API usage will depend on the number and age of the posts, if you a tracking/preserving http URLs, additional arbitrary URLs, etc.
+If you connect your SharedCount.com account to your Facebook account (look in your SharedCount.com account area), you receive 10,000 API calls per day. With the caching methods in Shared Counts, this limit should large sites. For reference, a site with ~3,000 posts uses between 500-2000 API calls per day. API usage will depend on the number and age of the posts, if you a tracking/preserving http URLs, additional arbitrary URLs, etc. This is recommended and so far has worked will with medium to large sites (A few sites have thousands of posts with millions of pageviews/month).
 
 ## Native
 
