@@ -1,7 +1,6 @@
 New share buttons can be added and made available using a few filters.
 
 * Reddit
-* Yumly
 * SMS
 
 >**Note:** You are responsible for adding the actual icon (using Font Awesome, etc) as Shared Counts only includes icons for the services included in the core plugin.
