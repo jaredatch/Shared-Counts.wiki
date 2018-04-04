@@ -2,6 +2,7 @@
 - [ ] Update the plugin constant version
 - [ ] Make sure changelog.md is up-to-date
 - [ ] Update version and changelog in readme.txt
+- [ ] Update version in README.md
 - [ ] Run `gulp build`
 - [ ] Test for site updating plugin (use FTP to update files)
 - [ ] Test for site newly installing plugin (delete on Plugins page, add new plugin, and activate)
