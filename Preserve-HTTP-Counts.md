@@ -35,5 +35,5 @@ function shared_counts_maybe_preserve_http( $preserve, $id ) {
 	// This will return true by default.
 	return $preserve;
 }
-add_filter( 'shared_counts_preserve_http, 'shareds_count_maybe_preserve_http', 10, 2 );
+add_filter( 'shared_counts_preserve_http, 'shared_counts_maybe_preserve_http', 10, 2 );
 ```
